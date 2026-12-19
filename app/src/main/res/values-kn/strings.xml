@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">ಲೆಡ್ಜರ್ಲಿ</string>
+    <string name="tagline">ನಿಮ್ಮ ವ್ಯಾಪಾರಕ್ಕಾಗಿ ಸುಲಭವಾದ ಖಾತೆ ಪುಸ್ತಕ</string>
+    <string name="offline_badge">ಆಫ್‌ಲೈನ್ ಸಿದ್ಧವಾಗಿದೆ</string>
+
+    <!-- Language Selection & Onboarding -->
+    <string name="onboarding_title">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onboarding_subtitle">ನೀವು ಸುಲಭವಾಗಿ ಓದಲು ಮತ್ತು ಬರೆಯಲು ಇಷ್ಟಪಡುವ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="continue_button">ಮುಂದುವರಿಯಿರಿ</string>
+    <string name="settings_language">ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ</string>
+
+    <!-- Dashboard & Ledger -->
+    <string name="dashboard_title">ಖಾತೆ ಪುಸ್ತಕ</string>
+    <string name="balance_summary_title">ನಿವ್ವಳ ಬಾಕಿ</string>
+    <string name="total_received">ಒಟ್ಟು ಜಮೆ</string>
+    <string name="total_paid">ಒಟ್ಟು ಖರ್ಚು</string>
+    <string name="cash_in">+ ಬಂದ ಹಣ</string>
+    <string name="cash_out">- ಹೋದ ಹಣ</string>
+    <string name="today">ಇಂದು</string>
+    <string name="yesterday">ನಿನ್ನೆ</string>
+    <string name="empty_ledger_title">ಯಾವುದೇ ನಮೂದುಗಳಿಲ್ಲ</string>
+    <string name="empty_ledger_subtitle">ಮೊದಲ ನಮೂದನ್ನು ಸೇರಿಸಲು ಕೆಳಗಿನ ಬಟನ್ ಒತ್ತಿರಿ.</string>
+
+    <!-- Add Transaction Dialog -->
+    <string name="add_transaction_title_in">ಜಮೆ ನಮೂದು ಸೇರಿಸಿ</string>
+    <string name="add_transaction_title_out">ಖರ್ಚು ನಮೂದು ಸೇರಿಸಿ</string>
+    <string name="transaction_type_credit">ಜಮೆ (+)</string>
+    <string name="transaction_type_debit">ಖರ್ಚು (-)</string>
+    <string name="amount_label">ಮೊತ್ತ (₹)</string>
+    <string name="amount_hint">0</string>
+    <string name="party_name_label">ಗ್ರಾಹಕ / ವ್ಯಕ್ತಿಯ ಹೆಸರು</string>
+    <string name="party_name_hint">ಉದಾ. ರಮೇಶ್ ಅಥವಾ ವ್ಯಾಪಾರಿ</string>
+    <string name="note_label">ವಿವರ (ಐಚ್ಛಿಕ)</string>
+    <string name="note_hint">ಉದಾ. ದಿನಸಿ, ಹಾಲು, ಚಹಾ, ಬಾಡಿಗೆ</string>
+    <string name="payment_mode_label">ಪಾವತಿ ವಿಧಾನ</string>
+    <string name="payment_mode_cash">ನಗದು (Cash)</string>
+    <string name="payment_mode_upi">ಯುಪಿಐ (UPI)</string>
+    <string name="payment_mode_bank">ಬ್ಯಾಂಕ್ (Bank)</string>
+    <string name="save_transaction">ಉಳಿಸಿ</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_invalid_amount">ದಯವಿಟ್ಟು ಸರಿಯಾದ ಮೊತ್ತವನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="transaction_saved">ನಮೂದನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ</string>
+
+    <!-- Notification Access Permission -->
+    <string name="notification_permission_title">ಪಾವತಿ ಎಚ್ಚರಿಕೆ ಅನುಮತಿ</string>
+    <string name="notification_permission_subtitle">ಪಾವತಿ ಸೂಚನೆಗಳನ್ನು ಓದಿ ವೇಗವಾಗಿ ಪರಿಶೀಲಿಸಲು ಮತ್ತು ಉಳಿಸಲು ಲೆಡ್ಜರ್ಲಿಗೆ ಅನುಮತಿ ನೀಡಿ.</string>
+    <string name="notification_permission_status_granted">ಅಧಿಸೂಚನೆ ಅನುಮತಿ ಸಕ್ರಿಯವಾಗಿದೆ</string>
+    <string name="notification_permission_status_not_granted">ಅಧಿಸೂಚನೆ ಅನುಮತಿ ಸಕ್ರಿಯವಾಗಿಲ್ಲ</string>
+    <string name="notification_permission_why_title">ಲೆಡ್ಜರ್ಲಿ ಇದನ್ನು ಏಕೆ ಕೇಳುತ್ತಿದೆ</string>
+    <string name="notification_permission_why_desc">ಬರುವ ಪಾವತಿ ಸೂಚನೆಗಳನ್ನು ಓದಿ, ಖಾತೆಗೆ ಸೇರಿಸುವ ಮೊದಲು ನಿಮ್ಮ ಪರಿಶೀಲನೆಗಾಗಿ ಇಡುತ್ತದೆ.</string>
+    <string name="notification_permission_privacy_title">ನಿಮ್ಮ ಮಾಹಿತಿ ಖಾಸಗಿ ಮತ್ತು ಆಫ್‌ಲೈನ್ ಆಗಿರುತ್ತದೆ</string>
+    <string name="notification_permission_privacy_desc">ಸೂಚನೆಗಳಲ್ಲಿ ಹಣಕಾಸು ವಿವರಗಳು ಇರಬಹುದು. ಎಲ್ಲಾ ಪ್ರಕ್ರಿಯೆ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಸಂಪೂರ್ಣ ಆಫ್‌ಲೈನ್ ಆಗಿ ನಡೆಯುತ್ತದೆ ಮತ್ತು ಯಾವುದೇ ಸರ್ವರ್‌ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.</string>
+    <string name="notification_permission_scope_title">ಬೆಂಬಲಿತ ಆ್ಯಪ್‌ಗಳು ಮಾತ್ರ, ಹಳೆಯ ಇತಿಹಾಸವಿಲ್ಲ</string>
+    <string name="notification_permission_scope_desc">ಬೆಂಬಲಿತ ಪಾವತಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಆ್ಯಪ್‌ಗಳನ್ನು ಮಾತ್ರ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ. ವೈಯಕ್ತಿಕ ಚಾಟ್‌ಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಹಳೆಯ ಸೂಚನೆಗಳನ್ನು ಓದುವುದಿಲ್ಲ.</string>
+    <string name="notification_permission_open_settings">ಅಧಿಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="notification_permission_continue">ಖಾತೆ ಪುಸ್ತಕಕ್ಕೆ ಮುಂದುವರಿಯಿರಿ</string>
+    <string name="notification_permission_skip">ಈಗ ಬಿಟ್ಟುಬಿಡಿ</string>
+
+    <!-- Notification Inbox -->
+    <string name="inbox_title">ಅಧಿಸೂಚನೆ ಇನ್‌ಬಾಕ್ಸ್</string>
+    <string name="inbox_nav_description">ಅಧಿಸೂಚನೆ ಇನ್‌ಬಾಕ್ಸ್ ತೆರೆಯಿರಿ</string>
+    <string name="inbox_navigate_back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="inbox_tab_pending">ಬಾಕಿ (%1$d)</string>
+    <string name="inbox_tab_history">ಇತಿಹಾಸ</string>
+    <string name="inbox_empty_pending_title">ಬಾಕಿ ಇರುವ ಸೂಚನೆಗಳಿಲ್ಲ</string>
+    <string name="inbox_empty_pending_subtitle">ಬೆಂಬಲಿತ ಆ್ಯಪ್‌ಗಳಿಂದ ಬರುವ ಹೊಸ ಪಾವತಿ ಎಚ್ಚರಿಕೆಗಳು ಖಾತೆಗೆ ಸೇರಿಸುವ ಮೊದಲು ನಿಮ್ಮ ಪರಿಶೀಲನೆಗಾಗಿ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+    <string name="inbox_empty_history_title">ಹಳೆಯ ಸೂಚನೆಗಳಿಲ್ಲ</string>
+    <string name="inbox_empty_history_subtitle">ದೃಢಪಡಿಸಿದ ಅಥವಾ ತೆಗೆದುಹಾಕಿದ ಸೂಚನೆಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+    <string name="inbox_direction_received">ಹಣ ಬಂದಿದೆ</string>
+    <string name="inbox_direction_paid">ಹಣ ಪಾವತಿಸಲಾಗಿದೆ</string>
+    <string name="inbox_direction_unknown">ದಿಕ್ಕು ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ</string>
+    <string name="inbox_status_settled">ಸೇರಿಸಲು ಸಿದ್ಧವಾಗಿದೆ</string>
+    <string name="inbox_status_pending">ಬಾಕಿ ಇರುವ ಪಾವತಿ</string>
+    <string name="inbox_status_failed">ವಿಫಲವಾದ ಪಾವತಿ</string>
+    <string name="inbox_status_ambiguous">ಪರಿಶೀಲನೆ ಅಗತ್ಯ</string>
+    <string name="inbox_status_unrecognized">ಗುರುತಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="inbox_status_confirmed">ಖಾತೆಗೆ ಸೇರಿಸಲಾಗಿದೆ</string>
+    <string name="inbox_status_dismissed">ತೆಗೆದುಹಾಕಲಾಗಿದೆ</string>
+    <string name="inbox_duplicate_warning_cross_channel">ಸಂಭಾವ್ಯ ನಕಲು: ಇದೇ ಮೊತ್ತದ ಮತ್ತೊಂದು ಎಚ್ಚರಿಕೆ ಅದೇ ಸಮಯದಲ್ಲಿ ಬಂದಿದೆ. ಸೇರಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="inbox_duplicate_warning_fingerprint">ಸಂಭಾವ್ಯ ನಕಲು: ಇದೇ ರೀತಿಯ ಎಚ್ಚರಿಕೆ ಇತ್ತೀಚೆಗೆ ದಾಖಲಾಗಿದೆ. ಸೇರಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="inbox_duplicate_warning_exact">ಸಂಭಾವ್ಯ ನಕಲು: ಇನ್‌ಬಾಕ್ಸ್‌ನಲ್ಲಿ ಅದೇ ರೆಫರೆನ್ಸ್ ಐಡಿ ಇದೆ. ಸೇರಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="inbox_ineligible_pending">ಇನ್ನೂ ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ: ಈ ಪಾವತಿ ಇನ್ನೂ ಬಾಕಿ ಇದೆ.</string>
+    <string name="inbox_ineligible_failed">ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ: ಈ ಪಾವತಿ ವಿಫಲವಾಗಿದೆ.</string>
+    <string name="inbox_ineligible_ambiguous">ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ: ಸಂದೇಶದಲ್ಲಿ ವಿರುದ್ಧ ವಿವರಗಳಿವೆ.</string>
+    <string name="inbox_ineligible_unrecognized">ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ: ಈ ಎಚ್ಚರಿಕೆಯಿಂದ ಪಾವತಿ ವಿವರಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="inbox_ineligible_evidence">ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ: ಈ ಎಚ್ಚರಿಕೆಯಿಂದ ಪಾವತಿ ಪೂರ್ಣಗೊಂಡಿರುವುದನ್ನು ದೃಢಪಡಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="inbox_action_review_confirm">ಪರಿಶೀಲಿಸಿ ಸೇರಿಸಿ</string>
+    <string name="inbox_action_dismiss">ತೆಗೆದುಹಾಕಿ</string>
+    <string name="inbox_confirm_dialog_title">ನಮೂದನ್ನು ದೃಢಪಡಿಸಿ</string>
+    <string name="inbox_confirm_payment_mode_required">ಪಾವತಿ ವಿಧಾನ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ. ಪಾವತಿ ಹೇಗೆ ನಡೆಯಿತು ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ:</string>
+    <string name="inbox_confirm_button">ಖಾತೆಗೆ ಸೇರಿಸಿ</string>
+    <string name="inbox_feedback_confirmed">ನಿಮ್ಮ ಖಾತೆಗೆ ಸೇರಿಸಲಾಗಿದೆ</string>
+    <string name="inbox_feedback_dismissed">ಸೂಚನೆಯನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ</string>
+    <string name="inbox_error_confirm_failed">ನಮೂದನ್ನು ಸೇರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="inbox_error_dismiss_failed">ಸೂಚನೆಯನ್ನು ತೆಗೆದುಹಾಕಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+</resources>

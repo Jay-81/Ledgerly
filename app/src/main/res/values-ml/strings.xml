@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">ലെഡ്ജർലി</string>
+    <string name="tagline">നിങ്ങളുടെ ബിസിനസ്സിനായുള്ള ലളിതമായ കണക്കുപുസ്തകം</string>
+    <string name="offline_badge">ഓഫ്‌ലൈൻ തയ്യാറാണ്</string>
+
+    <!-- Language Selection & Onboarding -->
+    <string name="onboarding_title">നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="onboarding_subtitle">നിങ്ങൾക്ക് എളുപ്പത്തിൽ വായിക്കാനും രേഖപ്പെടുത്താനും കഴിയുന്ന ഭാഷ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="continue_button">തുടരുക</string>
+    <string name="settings_language">ഭാഷ മാറ്റുക</string>
+
+    <!-- Dashboard & Ledger -->
+    <string name="dashboard_title">കണക്കുപുസ്തകം</string>
+    <string name="balance_summary_title">ബാക്കി തുക</string>
+    <string name="total_received">ആകെ വരവ്</string>
+    <string name="total_paid">ആകെ ചിലവ്</string>
+    <string name="cash_in">+ വരവ്</string>
+    <string name="cash_out">- ചിലവ്</string>
+    <string name="today">ഇന്ന്</string>
+    <string name="yesterday">ഇന്നലെ</string>
+    <string name="empty_ledger_title">ഇടപാടുകൾ ഒന്നും രേഖപ്പെടുത്തിയിട്ടില്ല</string>
+    <string name="empty_ledger_subtitle">ആദ്യ ഇടപാട് ചേർക്കാൻ താഴെയുള്ള ബട്ടൺ അമർത്തുക.</string>
+
+    <!-- Add Transaction Dialog -->
+    <string name="add_transaction_title_in">വരവ് രേഖപ്പെടുത്തുക</string>
+    <string name="add_transaction_title_out">ചിലവ് രേഖപ്പെടുത്തുക</string>
+    <string name="transaction_type_credit">വരവ് (+)</string>
+    <string name="transaction_type_debit">ചിലവ് (-)</string>
+    <string name="amount_label">തുക (₹)</string>
+    <string name="amount_hint">0</string>
+    <string name="party_name_label">ഉപഭോക്താവ് / വ്യക്തിയുടെ പേര്</string>
+    <string name="party_name_hint">ഉദാ. രമേഷ് അല്ലെങ്കിൽ വ്യാപാരി</string>
+    <string name="note_label">കുറിപ്പ് (ഓപ്ഷണൽ)</string>
+    <string name="note_hint">ഉദാ. പലചരക്ക്, പാൽ, ചായ, വാടക</string>
+    <string name="payment_mode_label">പണമിടപാട് രീതി</string>
+    <string name="payment_mode_cash">പണം (Cash)</string>
+    <string name="payment_mode_upi">യുപിഐ (UPI)</string>
+    <string name="payment_mode_bank">ബാങ്ക് (Bank)</string>
+    <string name="save_transaction">സേവ് ചെയ്യുക</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_invalid_amount">ശരിയായ തുക രേഖപ്പെടുത്തുക</string>
+    <string name="transaction_saved">ഇടപാട് വിജയകരമായി രേഖപ്പെടുത്തി</string>
+
+    <!-- Notification Access Permission -->
+    <string name="notification_permission_title">പേയ്‌മെന്റ് അലേർട്ട് അനുമതി</string>
+    <string name="notification_permission_subtitle">പേയ്‌മെന്റ് അറിയിപ്പുകൾ വായിച്ച് വേഗത്തിൽ പരിശോധിച്ച് സേവ് ചെയ്യാൻ ലെഡ്ജർലിക്ക് അനുമതി നൽകുക.</string>
+    <string name="notification_permission_status_granted">അറിയിപ്പ് അനുമതി ഓണാണ്</string>
+    <string name="notification_permission_status_not_granted">അറിയിപ്പ് അനുമതി ഓണല്ല</string>
+    <string name="notification_permission_why_title">ലെഡ്ജർലി ഇത് എന്തിനാണ് ചോദിക്കുന്നത്</string>
+    <string name="notification_permission_why_desc">വരുന്ന പേയ്‌മെന്റ് അറിയിപ്പുകൾ വായിച്ച്, അക്കൗണ്ടിൽ ചേർക്കുന്നതിന് മുമ്പ് നിങ്ങളുടെ പരിശോധനയ്ക്കായി സൂക്ഷിക്കുന്നു.</string>
+    <string name="notification_permission_privacy_title">നിങ്ങളുടെ വിവരങ്ങൾ സ്വകാര്യവും ഓഫ്‌ലൈനുമാണ്</string>
+    <string name="notification_permission_privacy_desc">അറിയിപ്പുകളിൽ സാമ്പത്തിക വിവരങ്ങൾ ഉണ്ടായേക്കാം. എല്ലാ പ്രവർത്തനങ്ങളും നിങ്ങളുടെ ഫോണിൽ പൂർണ്ണമായും ഓഫ്‌ലൈനായി നടക്കുന്നു, ഒരു സെർവറിലേക്കും അയക്കില്ല.</string>
+    <string name="notification_permission_scope_title">പിന്തുണയുള്ള ആപ്പുകൾ മാത്രം, പഴയ ചരിത്രമില്ല</string>
+    <string name="notification_permission_scope_desc">പിന്തുണയുള്ള പേയ്‌മെന്റ്, ബാങ്ക് ആപ്പുകൾ മാത്രമേ പരിശോധിക്കൂ. സ്വകാര്യ ചാറ്റുകൾ ഒഴിവാക്കപ്പെടും; പഴയ അറിയിപ്പുകൾ ഒരിക്കലും വായിക്കില്ല.</string>
+    <string name="notification_permission_open_settings">അറിയിപ്പ് ക്രമീകരണങ്ങൾ തുറക്കുക</string>
+    <string name="notification_permission_continue">കണക്കുപുസ്തകത്തിലേക്ക് പോകുക</string>
+    <string name="notification_permission_skip">ഇപ്പോൾ ഒഴിവാക്കുക</string>
+
+    <!-- Notification Inbox -->
+    <string name="inbox_title">അറിയിപ്പ് ഇൻബോക്സ്</string>
+    <string name="inbox_nav_description">അറിയിപ്പ് ഇൻബോക്സ് തുറക്കുക</string>
+    <string name="inbox_navigate_back">തിരികെ</string>
+    <string name="inbox_tab_pending">ബാക്കിയുള്ളവ (%1$d)</string>
+    <string name="inbox_tab_history">ചരിത്രം</string>
+    <string name="inbox_empty_pending_title">ബാക്കിയുള്ള അറിയിപ്പുകളൊന്നുമില്ല</string>
+    <string name="inbox_empty_pending_subtitle">പിന്തുണയുള്ള ആപ്പുകളിൽ നിന്നുള്ള പുതിയ പേയ്‌മെന്റ് അലേർട്ടുകൾ കണക്കിൽ ചേർക്കുന്നതിന് മുമ്പ് പരിശോധിക്കാനായി ഇവിടെ കാണിക്കും.</string>
+    <string name="inbox_empty_history_title">പഴയ അറിയിപ്പുകളൊന്നുമില്ല</string>
+    <string name="inbox_empty_history_subtitle">സ്ഥിരീകരിച്ചതോ ഒഴിവാക്കിയതോ ആയ അറിയിപ്പുകൾ ഇവിടെ കാണാം.</string>
+    <string name="inbox_direction_received">പണം ലഭിച്ചു</string>
+    <string name="inbox_direction_paid">പണം നൽകി</string>
+    <string name="inbox_direction_unknown">ദിശ വ്യക്തമല്ല</string>
+    <string name="inbox_status_settled">ചേർക്കാൻ തയ്യാർ</string>
+    <string name="inbox_status_pending">പേയ്‌മെന്റ് ബാക്കിയാണ്</string>
+    <string name="inbox_status_failed">പേയ്‌മെന്റ് പരാജയപ്പെട്ടു</string>
+    <string name="inbox_status_ambiguous">പരിശോധന ആവശ്യമാണ്</string>
+    <string name="inbox_status_unrecognized">തിരിച്ചറിയാനായില്ല</string>
+    <string name="inbox_status_confirmed">കണക്കിൽ ചേർത്തു</string>
+    <string name="inbox_status_dismissed">ഒഴിവാക്കി</string>
+    <string name="inbox_duplicate_warning_cross_channel">ഡ്യൂപ്ലിക്കേറ്റ് മുന്നറിയിപ്പ്: ഇതേ തുകയ്ക്കുള്ള മറ്റൊരു അലേർട്ട് ഇതേ സമയത്ത് വന്നിട്ടുണ്ട്. ചേർക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക.</string>
+    <string name="inbox_duplicate_warning_fingerprint">ഡ്യൂപ്ലിക്കേറ്റ് മുന്നറിയിപ്പ്: സമാനമായ ഒരു അലേർട്ട് അടുത്തിടെ ലഭിച്ചിട്ടുണ്ട്. ചേർക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക.</string>
+    <string name="inbox_duplicate_warning_exact">ഡ്യൂപ്ലിക്കേറ്റ് മുന്നറിയിപ്പ്: ഇൻബോക്സിൽ ഇതേ റഫറൻസ് ഐഡി ഉണ്ട്. ചേർക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക.</string>
+    <string name="inbox_ineligible_pending">ഇപ്പോൾ ചേർക്കാനാവില്ല: ഈ പേയ്‌മെന്റ് ഇതുവരെ പൂർത്തിയായിട്ടില്ല.</string>
+    <string name="inbox_ineligible_failed">ചേർക്കാനാവില്ല: ഈ പേയ്‌മെന്റ് പരാജയപ്പെട്ടു.</string>
+    <string name="inbox_ineligible_ambiguous">സ്വയമേവ ചേർക്കാനാവില്ല: സന്ദേശത്തിൽ പരസ്പരവിരുദ്ധമായ വിവരങ്ങളുണ്ട്.</string>
+    <string name="inbox_ineligible_unrecognized">ചേർക്കാനാവില്ല: ഈ അലേർട്ടിൽ നിന്ന് പേയ്‌മെന്റ് വിവരങ്ങൾ വ്യക്തമായി വായിക്കാനായില്ല.</string>
+    <string name="inbox_ineligible_evidence">ചേർക്കാനാവില്ല: പേയ്‌മെന്റ് പൂർത്തിയായതായി ഈ അലേർട്ടിൽ നിന്ന് സ്ഥിരീകരിക്കാനായില്ല.</string>
+    <string name="inbox_action_review_confirm">പരിശോധിച്ച് ചേർക്കുക</string>
+    <string name="inbox_action_dismiss">ഒഴിവാക്കുക</string>
+    <string name="inbox_confirm_dialog_title">ഇടപാട് സ്ഥിരീകരിക്കുക</string>
+    <string name="inbox_confirm_payment_mode_required">പേയ്‌മെന്റ് രീതി വ്യക്തമല്ല. ഇടപാട് എങ്ങനെ നടന്നുവെന്ന് തിരഞ്ഞെടുക്കുക:</string>
+    <string name="inbox_confirm_button">കണക്കിൽ ചേർക്കുക</string>
+    <string name="inbox_feedback_confirmed">നിങ്ങളുടെ കണക്കിൽ ചേർത്തു</string>
+    <string name="inbox_feedback_dismissed">അറിയിപ്പ് ഒഴിവാക്കി</string>
+    <string name="inbox_error_confirm_failed">ഇടപാട് ചേർക്കാനായില്ല. വിവരങ്ങൾ പരിശോധിക്കുക.</string>
+    <string name="inbox_error_dismiss_failed">അറിയിപ്പ് ഒഴിവാക്കാനായില്ല.</string>
+</resources>

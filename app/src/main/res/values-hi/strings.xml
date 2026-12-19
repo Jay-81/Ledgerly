@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">लेजरली</string>
+    <string name="tagline">आपके व्यापार के लिए आसान खाता बही</string>
+    <string name="offline_badge">ऑफ़लाइन तैयार</string>
+
+    <!-- Language Selection & Onboarding -->
+    <string name="onboarding_title">अपनी पसंदीदा भाषा चुनें</string>
+    <string name="onboarding_subtitle">वह भाषा चुनें जिसमें आप आसानी से हिसाब-किताब रख सकें।</string>
+    <string name="continue_button">आगे बढ़ें</string>
+    <string name="settings_language">भाषा बदलें</string>
+
+    <!-- Dashboard & Ledger -->
+    <string name="dashboard_title">खाता बही</string>
+    <string name="balance_summary_title">कुल शेष (बैलेंस)</string>
+    <string name="total_received">कुल आया</string>
+    <string name="total_paid">कुल गया</string>
+    <string name="cash_in">+ आया / जमा</string>
+    <string name="cash_out">- गया / खर्च</string>
+    <string name="today">आज</string>
+    <string name="yesterday">कल</string>
+    <string name="empty_ledger_title">कोई लेन-देन दर्ज नहीं है</string>
+    <string name="empty_ledger_subtitle">पहला हिसाब जोड़ने के लिए नीचे दिए गए बटन पर टैप करें।</string>
+
+    <!-- Add Transaction Dialog -->
+    <string name="add_transaction_title_in">जमा (आया) दर्ज करें</string>
+    <string name="add_transaction_title_out">खर्च (गया) दर्ज करें</string>
+    <string name="transaction_type_credit">जमा (+)</string>
+    <string name="transaction_type_debit">खर्च (-)</string>
+    <string name="amount_label">रकम (₹)</string>
+    <string name="amount_hint">0</string>
+    <string name="party_name_label">ग्राहक / पार्टी का नाम</string>
+    <string name="party_name_hint">उदा. रमेश या सप्लायर</string>
+    <string name="note_label">विवरण / नोट (वैकल्पिक)</string>
+    <string name="note_hint">उदा. राशन, दूध, चाय, किराया</string>
+    <string name="payment_mode_label">भुगतान का माध्यम</string>
+    <string name="payment_mode_cash">नकद (Cash)</string>
+    <string name="payment_mode_upi">यूपीआई (UPI)</string>
+    <string name="payment_mode_bank">बैंक (Bank)</string>
+    <string name="save_transaction">दर्ज करें</string>
+    <string name="cancel">रद्द करें</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_invalid_amount">कृपया 0 से अधिक सही रकम दर्ज करें</string>
+    <string name="transaction_saved">लेन-देन सफलतापूर्वक दर्ज हुआ</string>
+
+    <!-- Notification Access Permission -->
+    <string name="notification_permission_title">पेमेंट अलर्ट की अनुमति</string>
+    <string name="notification_permission_subtitle">पेमेंट सूचनाओं को पढ़कर जल्दी जांचने और सहेजने के लिए लेजरली को अनुमति दें।</string>
+    <string name="notification_permission_status_granted">नोटिफिकेशन अनुमति चालू है</string>
+    <string name="notification_permission_status_not_granted">नोटिफिकेशन अनुमति चालू नहीं है</string>
+    <string name="notification_permission_why_title">लेजरली यह अनुमति क्यों मांगता है</string>
+    <string name="notification_permission_why_desc">लेजरली आने वाले पेमेंट अलर्ट पढ़ता है और खाता बही में जोड़ने से पहले आपकी जांच के लिए रखता है।</string>
+    <string name="notification_permission_privacy_title">आपका डेटा निजी और ऑफ़लाइन रहता है</string>
+    <string name="notification_permission_privacy_desc">सूचनाओं में वित्तीय जानकारी हो सकती है। सारा काम आपके फोन पर पूरी तरह ऑफ़लाइन होता है और किसी सर्वर पर नहीं भेजा जाता।</string>
+    <string name="notification_permission_scope_title">केवल पेमेंट ऐप्स, पुराना इतिहास नहीं</string>
+    <string name="notification_permission_scope_desc">केवल समर्थित पेमेंट और बैंक ऐप्स की जांच होती है। निजी चैट अनदेखे रहते हैं और लेजरली पुरानी सूचनाएं कभी नहीं पढ़ता।</string>
+    <string name="notification_permission_open_settings">नोटिफिकेशन सेटिंग्स खोलें</string>
+    <string name="notification_permission_continue">खाता बही पर जाएं</string>
+    <string name="notification_permission_skip">अभी छोड़ें</string>
+
+    <!-- Notification Inbox -->
+    <string name="inbox_title">नोटिफिकेशन इनबॉक्स</string>
+    <string name="inbox_nav_description">नोटिफिकेशन इनबॉक्स खोलें</string>
+    <string name="inbox_navigate_back">वापस जाएं</string>
+    <string name="inbox_tab_pending">बाकी (%1$d)</string>
+    <string name="inbox_tab_history">इतिहास</string>
+    <string name="inbox_empty_pending_title">कोई बाकी सूचना नहीं है</string>
+    <string name="inbox_empty_pending_subtitle">समर्थित ऐप्स से आने वाले नए पेमेंट अलर्ट खाता बही में जोड़ने से पहले यहां जांच के लिए दिखेंगे।</string>
+    <string name="inbox_empty_history_title">कोई पुरानी सूचना नहीं है</string>
+    <string name="inbox_empty_history_subtitle">पुष्टि किए गए या हटाए गए नोटिफिकेशन यहां दिखेंगे।</string>
+    <string name="inbox_direction_received">पैसे मिले (आया)</string>
+    <string name="inbox_direction_paid">पैसे दिए (गया)</string>
+    <string name="inbox_direction_unknown">दिशा स्पष्ट नहीं</string>
+    <string name="inbox_status_settled">जोड़ने के लिए तैयार</string>
+    <string name="inbox_status_pending">पेमेंट बाकी है</string>
+    <string name="inbox_status_failed">पेमेंट विफल</string>
+    <string name="inbox_status_ambiguous">जांच आवश्यक</string>
+    <string name="inbox_status_unrecognized">पहचाना नहीं गया</string>
+    <string name="inbox_status_confirmed">खाता बही में जोड़ा गया</string>
+    <string name="inbox_status_dismissed">हटाया गया</string>
+    <string name="inbox_duplicate_warning_cross_channel">संभावित डुप्लिकेट: इसी रकम का एक और अलर्ट लगभग उसी समय आया था। जोड़ने से पहले जांच लें।</string>
+    <string name="inbox_duplicate_warning_fingerprint">संभावित डुप्लिकेट: ऐसा ही एक अलर्ट हाल ही में मिला था। जोड़ने से पहले जांच लें।</string>
+    <string name="inbox_duplicate_warning_exact">संभावित डुप्लिकेट: इनबॉक्स में समान रेफरेंस आईडी मिली है। जोड़ने से पहले जांच लें।</string>
+    <string name="inbox_ineligible_pending">अभी नहीं जोड़ सकते: यह पेमेंट अभी बाकी है और पूरा नहीं हुआ है।</string>
+    <string name="inbox_ineligible_failed">नहीं जोड़ सकते: यह पेमेंट विफल हो गया था।</string>
+    <string name="inbox_ineligible_ambiguous">अपने आप नहीं जोड़ सकते: इस संदेश में जानकारी परस्पर विरोधी है।</string>
+    <string name="inbox_ineligible_unrecognized">नहीं जोड़ सकते: इस अलर्ट से पेमेंट का विवरण स्पष्ट रूप से पढ़ा नहीं जा सका।</string>
+    <string name="inbox_ineligible_evidence">नहीं जोड़ सकते: इस अलर्ट से पेमेंट पूरा होने की पुष्टि नहीं हो सकी।</string>
+    <string name="inbox_action_review_confirm">जांचें और जोड़ें</string>
+    <string name="inbox_action_dismiss">हटाएं</string>
+    <string name="inbox_confirm_dialog_title">प्रविष्टि की पुष्टि करें</string>
+    <string name="inbox_confirm_payment_mode_required">भुगतान का माध्यम स्पष्ट नहीं था। कृपया चुनें कि भुगतान कैसे हुआ:</string>
+    <string name="inbox_confirm_button">खाता बही में जोड़ें</string>
+    <string name="inbox_feedback_confirmed">खाता बही में जोड़ा गया</string>
+    <string name="inbox_feedback_dismissed">सूचना हटाई गई</string>
+    <string name="inbox_error_confirm_failed">प्रविष्टि जोड़ी नहीं जा सकी। कृपया विवरण जांचें।</string>
+    <string name="inbox_error_dismiss_failed">सूचना हटाई नहीं जा सकी।</string>
+</resources>

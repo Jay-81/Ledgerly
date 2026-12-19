@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">Ledgerly</string>
+    <string name="tagline">Simple merchant ledger for your business</string>
+    <string name="offline_badge">Offline Ready</string>
+
+    <!-- Language Selection & Onboarding -->
+    <string name="onboarding_title">Choose your preferred language</string>
+    <string name="onboarding_subtitle">Select the language you are most comfortable reading and recording in.</string>
+    <string name="continue_button">Continue</string>
+    <string name="settings_language">Change Language</string>
+
+    <!-- Dashboard & Ledger -->
+    <string name="dashboard_title">Ledger</string>
+    <string name="balance_summary_title">Net Balance</string>
+    <string name="total_received">Total In</string>
+    <string name="total_paid">Total Out</string>
+    <string name="cash_in">+ CASH IN</string>
+    <string name="cash_out">- CASH OUT</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="empty_ledger_title">No transactions yet</string>
+    <string name="empty_ledger_subtitle">Tap + CASH IN or - CASH OUT below to record your first entry.</string>
+
+    <!-- Add Transaction Dialog -->
+    <string name="add_transaction_title_in">Record Cash In</string>
+    <string name="add_transaction_title_out">Record Cash Out</string>
+    <string name="transaction_type_credit">Received (+)</string>
+    <string name="transaction_type_debit">Paid (-)</string>
+    <string name="amount_label">Amount (₹)</string>
+    <string name="amount_hint">0</string>
+    <string name="party_name_label">Customer / Supplier Name</string>
+    <string name="party_name_hint">e.g. Ramesh or Supplier</string>
+    <string name="note_label">Note / Item Details (optional)</string>
+    <string name="note_hint">e.g. Grocery items, Milk, Tea, Rent</string>
+    <string name="payment_mode_label">Payment Mode</string>
+    <string name="payment_mode_cash">Cash</string>
+    <string name="payment_mode_upi">UPI</string>
+    <string name="payment_mode_bank">Bank</string>
+    <string name="save_transaction">Save Entry</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_invalid_amount">Please enter an amount greater than 0</string>
+    <string name="transaction_saved">Entry recorded in ledger</string>
+
+    <!-- Notification Access Permission -->
+    <string name="notification_permission_title">Payment Alert Capture</string>
+    <string name="notification_permission_subtitle">Allow Ledgerly to read payment alerts so you can review and save them faster.</string>
+    <string name="notification_permission_status_granted">Notification access is enabled</string>
+    <string name="notification_permission_status_not_granted">Notification access is not enabled</string>
+    <string name="notification_permission_why_title">Why Ledgerly asks for this</string>
+    <string name="notification_permission_why_desc">Ledgerly reads incoming payment alerts and stages them for your review before adding to your ledger.</string>
+    <string name="notification_permission_privacy_title">Your data stays private and offline</string>
+    <string name="notification_permission_privacy_desc">Notifications may contain financial details. All processing stays 100% offline on your phone and is never sent to any server.</string>
+    <string name="notification_permission_scope_title">Supported apps only, no past history</string>
+    <string name="notification_permission_scope_desc">Only supported payment and banking apps are checked. Personal chats are ignored, and Ledgerly never reads past notifications.</string>
+    <string name="notification_permission_open_settings">Open Notification Settings</string>
+    <string name="notification_permission_continue">Continue to Ledger</string>
+    <string name="notification_permission_skip">Skip for now</string>
+
+    <!-- Notification Inbox -->
+    <string name="inbox_title">Notification Inbox</string>
+    <string name="inbox_nav_description">Open Notification Inbox</string>
+    <string name="inbox_navigate_back">Back</string>
+    <string name="inbox_tab_pending">Pending (%1$d)</string>
+    <string name="inbox_tab_history">History</string>
+    <string name="inbox_empty_pending_title">No pending notifications</string>
+    <string name="inbox_empty_pending_subtitle">New payment alerts from supported apps will appear here for your review before entering your ledger.</string>
+    <string name="inbox_empty_history_title">No past notifications</string>
+    <string name="inbox_empty_history_subtitle">Confirmed or dismissed notifications will appear here.</string>
+    <string name="inbox_direction_received">Money Received</string>
+    <string name="inbox_direction_paid">Money Paid</string>
+    <string name="inbox_direction_unknown">Direction Unclear</string>
+    <string name="inbox_status_settled">Ready to Add</string>
+    <string name="inbox_status_pending">Pending Payment</string>
+    <string name="inbox_status_failed">Failed Payment</string>
+    <string name="inbox_status_ambiguous">Needs Check</string>
+    <string name="inbox_status_unrecognized">Not Recognized</string>
+    <string name="inbox_status_confirmed">Added to Ledger</string>
+    <string name="inbox_status_dismissed">Dismissed</string>
+    <string name="inbox_duplicate_warning_cross_channel">Possible duplicate: Another alert for this amount arrived around the same time. Please check before adding.</string>
+    <string name="inbox_duplicate_warning_fingerprint">Possible duplicate: A similar alert was already captured recently. Please check before adding.</string>
+    <string name="inbox_duplicate_warning_exact">Possible duplicate: Matching reference ID found in inbox. Please check before adding.</string>
+    <string name="inbox_ineligible_pending">Cannot add yet: This payment is still pending and not confirmed as settled.</string>
+    <string name="inbox_ineligible_failed">Cannot add: This payment failed and did not complete.</string>
+    <string name="inbox_ineligible_ambiguous">Cannot add automatically: The message has conflicting details.</string>
+    <string name="inbox_ineligible_unrecognized">Cannot add: Ledgerly could not clearly read payment details from this alert.</string>
+    <string name="inbox_ineligible_evidence">Cannot add: Payment completion could not be confirmed from this alert.</string>
+    <string name="inbox_action_review_confirm">Review &amp; Add</string>
+    <string name="inbox_action_dismiss">Dismiss</string>
+    <string name="inbox_confirm_dialog_title">Confirm Entry</string>
+    <string name="inbox_confirm_payment_mode_required">Payment method was not clear. Please select how this payment happened:</string>
+    <string name="inbox_confirm_button">Add to Ledger</string>
+    <string name="inbox_feedback_confirmed">Added to your ledger</string>
+    <string name="inbox_feedback_dismissed">Notification dismissed</string>
+    <string name="inbox_error_confirm_failed">Could not add entry. Please check payment details.</string>
+    <string name="inbox_error_dismiss_failed">Could not dismiss notification.</string>
+</resources>

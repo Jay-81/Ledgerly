@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">లెడ్జర్లీ</string>
+    <string name="tagline">మీ వ్యాపారం కోసం సులభమైన ఖాతా పుస్తకం</string>
+    <string name="offline_badge">ఆఫ్‌లైన్ సిద్ధంగా ఉంది</string>
+
+    <!-- Language Selection & Onboarding -->
+    <string name="onboarding_title">మీ భాషను ఎంచుకోండి</string>
+    <string name="onboarding_subtitle">మీకు సౌకర్యంగా ఉండే భాషను ఎంచుకోండి.</string>
+    <string name="continue_button">కొనసాగించండి</string>
+    <string name="settings_language">భాషను మార్చండి</string>
+
+    <!-- Dashboard & Ledger -->
+    <string name="dashboard_title">ఖాతా పుస్తకం</string>
+    <string name="balance_summary_title">నికర నిల్వ</string>
+    <string name="total_received">మొత్తం జమ</string>
+    <string name="total_paid">మొత్తం ఖర్చు</string>
+    <string name="cash_in">+ వచ్చింది / జమ</string>
+    <string name="cash_out">- పోయింది / ఖర్చు</string>
+    <string name="today">ఈరోజు</string>
+    <string name="yesterday">నిన్న</string>
+    <string name="empty_ledger_title">లావాదేవీలు ఏవీ లేవు</string>
+    <string name="empty_ledger_subtitle">మొదటి లావాదేవీని నమోదు చేయడానికి కింద ఉన్న బటన్‌ను నొక్కండి.</string>
+
+    <!-- Add Transaction Dialog -->
+    <string name="add_transaction_title_in">జమ నమోదు చేయండి</string>
+    <string name="add_transaction_title_out">ఖర్చు నమోదు చేయండి</string>
+    <string name="transaction_type_credit">జమ (+)</string>
+    <string name="transaction_type_debit">ఖర్చు (-)</string>
+    <string name="amount_label">మొత్తం (₹)</string>
+    <string name="amount_hint">0</string>
+    <string name="party_name_label">కస్టమర్ / పార్టీ పేరు</string>
+    <string name="party_name_hint">ఉదా. రమేష్ లేదా సరఫరాదారు</string>
+    <string name="note_label">వివరాలు (ఐచ్ఛికం)</string>
+    <string name="note_hint">ఉదా. సరుకులు, పాలు, టీ, అద్దె</string>
+    <string name="payment_mode_label">చెల్లింపు విధానం</string>
+    <string name="payment_mode_cash">నగదు (Cash)</string>
+    <string name="payment_mode_upi">యుపిఐ (UPI)</string>
+    <string name="payment_mode_bank">బ్యాంక్ (Bank)</string>
+    <string name="save_transaction">సేవ్ చేయండి</string>
+    <string name="cancel">రద్దు చేయండి</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_invalid_amount">దయచేసి సరైన మొత్తాన్ని నమోదు చేయండి</string>
+    <string name="transaction_saved">లావాదేవీ విజయవంతంగా నమోదైంది</string>
+
+    <!-- Notification Access Permission -->
+    <string name="notification_permission_title">చెల్లింపు అలర్ట్ అనుమతి</string>
+    <string name="notification_permission_subtitle">చెల్లింపు నోటిఫికేషన్‌లను చదివి త్వరగా సరిచూసి సేవ్ చేయడానికి లెడ్జర్లీకి అనుమతి ఇవ్వండి.</string>
+    <string name="notification_permission_status_granted">నోటిఫికేషన్ అనుమతి ఆన్ చేయబడింది</string>
+    <string name="notification_permission_status_not_granted">నోటిఫికేషన్ అనుమతి ఆన్ చేయబడలేదు</string>
+    <string name="notification_permission_why_title">లెడ్జర్లీ ఇది ఎందుకు అడుగుతోంది</string>
+    <string name="notification_permission_why_desc">వచ్చే చెల్లింపు అలర్ట్‌లను చదివి, ఖాతాలో చేర్చే ముందు మీ పరిశీలన కోసం ఉంచుతుంది.</string>
+    <string name="notification_permission_privacy_title">మీ డేటా సురక్షితంగా మరియు ఆఫ్‌లైన్‌లో ఉంటుంది</string>
+    <string name="notification_permission_privacy_desc">నోటిఫికేషన్‌లలో ఆర్థిక వివరాలు ఉండవచ్చు. ప్రాసెసింగ్ అంతా మీ ఫోన్‌లోనే పూర్తిగా ఆఫ్‌లైన్‌లో జరుగుతుంది, ఏ సర్వర్‌కు పంపబడదు.</string>
+    <string name="notification_permission_scope_title">మద్దతు ఉన్న యాప్‌లు మాత్రమే, పాత చరిత్ర లేదు</string>
+    <string name="notification_permission_scope_desc">మద్దతు ఉన్న చెల్లింపు మరియు బ్యాంక్ యాప్‌లు మాత్రమే పరిశీలించబడతాయి. వ్యక్తిగత చాట్‌లు వదిలివేయబడతాయి; పాత నోటిఫికేషన్‌లు ఎప్పటికీ చదవబడవు.</string>
+    <string name="notification_permission_open_settings">నోటిఫికేషన్ సెట్టింగ్‌లు తెరవండి</string>
+    <string name="notification_permission_continue">ఖాతా పుస్తకానికి వెళ్ళండి</string>
+    <string name="notification_permission_skip">ఇప్పుడు దాటవేయండి</string>
+
+    <!-- Notification Inbox -->
+    <string name="inbox_title">నోటిఫికేషన్ ఇన్‌బాక్స్</string>
+    <string name="inbox_nav_description">నోటిఫికేషన్ ఇన్‌బాక్స్ తెరవండి</string>
+    <string name="inbox_navigate_back">వెనక్కి</string>
+    <string name="inbox_tab_pending">పెండింగ్ (%1$d)</string>
+    <string name="inbox_tab_history">చరిత్ర</string>
+    <string name="inbox_empty_pending_title">పెండింగ్ నోటిఫికేషన్‌లు లేవు</string>
+    <string name="inbox_empty_pending_subtitle">మద్దతు ఉన్న యాప్‌ల నుండి వచ్చే కొత్త చెల్లింపు అలర్ట్‌లు ఖాతాలో చేర్చే ముందు మీ పరిశీలన కోసం ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="inbox_empty_history_title">పాత నోటిఫికేషన్‌లు లేవు</string>
+    <string name="inbox_empty_history_subtitle">నిర్ధారించబడిన లేదా తీసివేయబడిన నోటిఫికేషన్‌లు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="inbox_direction_received">డబ్బు అందింది</string>
+    <string name="inbox_direction_paid">డబ్బు చెల్లించారు</string>
+    <string name="inbox_direction_unknown">దిశ స్పష్టంగా లేదు</string>
+    <string name="inbox_status_settled">చేర్చడానికి సిద్ధం</string>
+    <string name="inbox_status_pending">పెండింగ్ చెల్లింపు</string>
+    <string name="inbox_status_failed">విఫలమైన చెల్లింపు</string>
+    <string name="inbox_status_ambiguous">పరిశీలన అవసరం</string>
+    <string name="inbox_status_unrecognized">గుర్తించబడలేదు</string>
+    <string name="inbox_status_confirmed">ఖాతాలో చేర్చబడింది</string>
+    <string name="inbox_status_dismissed">తీసివేయబడింది</string>
+    <string name="inbox_duplicate_warning_cross_channel">నకిలీ హెచ్చరిక: ఇదే మొత్తానికి మరో అలర్ట్ అదే సమయంలో వచ్చింది. చేర్చే ముందు పరిశీలించండి.</string>
+    <string name="inbox_duplicate_warning_fingerprint">నకిలీ హెచ్చరిక: ఇలాంటి అలర్ట్ ఇటీవల నమోదైంది. చేర్చే ముందు పరిశీలించండి.</string>
+    <string name="inbox_duplicate_warning_exact">నకిలీ హెచ్చరిక: ఇన్‌బాక్స్‌లో ఒకే రిఫరెన్స్ ఐడి ఉంది. చేర్చే ముందు పరిశీలించండి.</string>
+    <string name="inbox_ineligible_pending">ఇంకా చేర్చలేము: ఈ చెల్లింపు ఇంకా పెండింగ్‌లో ఉంది.</string>
+    <string name="inbox_ineligible_failed">చేర్చలేము: ఈ చెల్లింపు విఫలమైంది.</string>
+    <string name="inbox_ineligible_ambiguous">స్వయంగా చేర్చలేము: సందేశంలో విరుద్ధమైన వివరాలు ఉన్నాయి.</string>
+    <string name="inbox_ineligible_unrecognized">చేర్చలేము: ఈ అలర్ట్ నుండి చెల్లింపు వివరాలు స్పష్టంగా చదవబడలేదు.</string>
+    <string name="inbox_ineligible_evidence">చేర్చలేము: ఈ అలర్ట్ నుండి చెల్లింపు పూర్తయినట్లు నిర్ధారించబడలేదు.</string>
+    <string name="inbox_action_review_confirm">పరిశీలించి చేర్చండి</string>
+    <string name="inbox_action_dismiss">తీసివేయండి</string>
+    <string name="inbox_confirm_dialog_title">నమోదును నిర్ధారించండి</string>
+    <string name="inbox_confirm_payment_mode_required">చెల్లింపు విధానం స్పష్టంగా లేదు. చెల్లింపు ఎలా జరిగిందో ఎంచుకోండి:</string>
+    <string name="inbox_confirm_button">ఖాతాలో చేర్చండి</string>
+    <string name="inbox_feedback_confirmed">మీ ఖాతాలో చేర్చబడింది</string>
+    <string name="inbox_feedback_dismissed">నోటిఫికేషన్ తీసివేయబడింది</string>
+    <string name="inbox_error_confirm_failed">నమోదును చేర్చలేకపోయాము. వివరాలను సరిచూడండి.</string>
+    <string name="inbox_error_dismiss_failed">నోటిఫికేషన్‌ను తీసివేయలేకపోయాము.</string>
+</resources>
