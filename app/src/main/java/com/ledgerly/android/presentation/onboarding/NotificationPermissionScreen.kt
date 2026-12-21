@@ -44,8 +44,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.ledgerly.android.R
-import com.ledgerly.android.core.designsystem.IncomeGreen
-import com.ledgerly.android.core.designsystem.PrimaryBlue
+import com.ledgerly.android.core.designsystem.LedgerlyTheme
 import com.ledgerly.android.core.designsystem.components.LedgerlyButton
 import com.ledgerly.android.core.notification.NotificationPermissionHelper
 
@@ -85,7 +84,8 @@ fun NotificationPermissionScreen(
                 if (isPermissionGranted) {
                     LedgerlyButton(
                         onClick = { viewModel.completePermissionStep(onContinueToLedger) },
-                        containerColor = IncomeGreen
+                        containerColor = LedgerlyTheme.colors.income,
+                        contentColor = LedgerlyTheme.colors.onIncome
                     ) {
                         Text(
                             text = stringResource(R.string.notification_permission_continue),
@@ -98,7 +98,8 @@ fun NotificationPermissionScreen(
                             val intent = NotificationPermissionHelper.createNotificationListenerSettingsIntent(context)
                             context.startActivity(intent)
                         },
-                        containerColor = PrimaryBlue
+                        containerColor = MaterialTheme.colorScheme.primary,
+                        contentColor = MaterialTheme.colorScheme.onPrimary
                     ) {
                         Text(
                             text = stringResource(R.string.notification_permission_open_settings),
@@ -169,18 +170,19 @@ fun NotificationPermissionScreen(
 
 @Composable
 private fun PermissionStatusBanner(isGranted: Boolean) {
+    val ext = LedgerlyTheme.colors
     Card(
-        shape = RoundedCornerShape(12.dp),
+        shape = MaterialTheme.shapes.medium,
         colors = CardDefaults.cardColors(
             containerColor = if (isGranted) {
-                IncomeGreen.copy(alpha = 0.12f)
+                ext.incomeContainer
             } else {
                 MaterialTheme.colorScheme.surfaceVariant
             }
         ),
         border = BorderStroke(
             width = 1.dp,
-            color = if (isGranted) IncomeGreen else MaterialTheme.colorScheme.outlineVariant
+            color = if (isGranted) ext.income else MaterialTheme.colorScheme.outlineVariant
         ),
         modifier = Modifier.fillMaxWidth()
     ) {
@@ -193,7 +195,7 @@ private fun PermissionStatusBanner(isGranted: Boolean) {
             Icon(
                 imageVector = if (isGranted) Icons.Default.CheckCircle else Icons.Default.NotificationsActive,
                 contentDescription = null,
-                tint = if (isGranted) IncomeGreen else PrimaryBlue,
+                tint = if (isGranted) ext.income else MaterialTheme.colorScheme.primary,
                 modifier = Modifier.size(28.dp)
             )
             Spacer(modifier = Modifier.width(12.dp))
@@ -231,7 +233,7 @@ private fun InfoPointCard(
             Icon(
                 imageVector = icon,
                 contentDescription = null,
-                tint = PrimaryBlue,
+                tint = MaterialTheme.colorScheme.primary,
                 modifier = Modifier.size(24.dp)
             )
             Spacer(modifier = Modifier.width(12.dp))

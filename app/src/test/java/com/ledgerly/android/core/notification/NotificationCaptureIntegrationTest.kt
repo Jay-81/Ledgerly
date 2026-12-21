@@ -370,6 +370,12 @@ class NotificationCaptureIntegrationTest {
             items.removeIf { it.id == item.id }
             flow.value = items.toList()
         }
+        override suspend fun getAllInboxItemsSnapshot(): List<NotificationInboxEntity> = items.toList()
+        override suspend fun insertInboxItemAbortOnConflict(item: NotificationInboxEntity): Long = insertInboxItem(item)
+        override suspend fun deleteAllInboxItems() {
+            items.clear()
+            flow.value = emptyList()
+        }
     }
 
     private class InMemoryTransactionDao : TransactionDao {
@@ -379,11 +385,22 @@ class NotificationCaptureIntegrationTest {
 
         override fun getAllTransactions(): Flow<List<TransactionEntity>> = flow
 
+        override fun getTransactionsInRange(startInclusiveMs: Long, endExclusiveMs: Long): Flow<List<TransactionEntity>> =
+            flow.map { list -> list.filter { it.timestamp in startInclusiveMs until endExclusiveMs } }
+
         override suspend fun insertTransaction(transaction: TransactionEntity): Long {
             val id = nextId++
             transactions.add(transaction.copy(id = id))
             flow.value = transactions.toList()
             return id
+        }
+
+        override suspend fun updateTransaction(transaction: TransactionEntity) {
+            val idx = transactions.indexOfFirst { it.id == transaction.id }
+            if (idx >= 0) {
+                transactions[idx] = transaction
+                flow.value = transactions.toList()
+            }
         }
 
         override suspend fun deleteTransaction(transaction: TransactionEntity) {
@@ -396,5 +413,11 @@ class NotificationCaptureIntegrationTest {
 
         override fun getTotalDebitPaise(): Flow<Long?> =
             flow.map { list -> list.filter { it.type == "DEBIT" }.sumOf { it.amountInPaise } }
+        override suspend fun getAllTransactionsSnapshot(): List<TransactionEntity> = transactions.toList()
+        override suspend fun insertTransactionAbortOnConflict(transaction: TransactionEntity): Long = insertTransaction(transaction)
+        override suspend fun deleteAllTransactions() {
+            transactions.clear()
+            flow.value = emptyList()
+        }
     }
 }

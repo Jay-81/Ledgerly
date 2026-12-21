@@ -60,7 +60,16 @@ enum class AmbiguityReason {
     MISSING_DIRECTION_INDICATOR,
 
     /** Grammar order is suspicious (e.g. payment request vs completed transfer) */
-    SUSPICIOUS_WORD_ORDER
+    SUSPICIOUS_WORD_ORDER,
+
+    /** Explicit failed or cancelled transaction notice (non-settled) */
+    FAILED_TRANSACTION,
+
+    /** Explicit pending or in-flight transaction notice (non-settled) */
+    PENDING_TRANSACTION,
+
+    /** Explicit reversal or refund notice (must not be treated as a new sale or expense) */
+    REVERSAL_OR_REFUND
 }
 
 /**

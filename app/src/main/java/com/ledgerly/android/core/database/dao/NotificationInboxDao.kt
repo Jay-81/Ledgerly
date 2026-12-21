@@ -27,8 +27,17 @@ interface NotificationInboxDao {
     @Query("SELECT * FROM notification_inbox WHERE post_timestamp BETWEEN :startTime AND :endTime ORDER BY post_timestamp DESC")
     suspend fun getItemsInTimeWindow(startTime: Long, endTime: Long): List<NotificationInboxEntity>
 
+    @Query("SELECT * FROM notification_inbox ORDER BY post_timestamp DESC")
+    suspend fun getAllInboxItemsSnapshot(): List<NotificationInboxEntity>
+
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     suspend fun insertInboxItem(item: NotificationInboxEntity): Long
+
+    @Insert(onConflict = OnConflictStrategy.ABORT)
+    suspend fun insertInboxItemAbortOnConflict(item: NotificationInboxEntity): Long
+
+    @Query("DELETE FROM notification_inbox")
+    suspend fun deleteAllInboxItems()
 
     @Update
     suspend fun updateInboxItem(item: NotificationInboxEntity)

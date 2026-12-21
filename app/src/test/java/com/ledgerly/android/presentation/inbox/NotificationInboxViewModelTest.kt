@@ -223,6 +223,34 @@ class NotificationInboxViewModelTest {
         assertThat(viewModel.uiState.value.isErrorFeedback).isFalse()
     }
 
+    @Test
+    fun reversalOrRefund_andFailed_mapToDistinctNonConfirmableIneligibleReasons() = runTest {
+        val reversal = createItem(
+            id = 70L,
+            status = TransactionStatus.UNKNOWN,
+            parseResultType = "AMBIGUOUS",
+            settlementEvidence = SettlementEvidence.INSUFFICIENT_EVIDENCE.name,
+            ruleIdentifier = "REVERSAL_OR_REFUND"
+        )
+        val failed = createItem(
+            id = 71L,
+            status = TransactionStatus.FAILED,
+            parseResultType = "AMBIGUOUS",
+            settlementEvidence = SettlementEvidence.FAILED_SETTLEMENT.name,
+            ruleIdentifier = "FAILED_TRANSACTION"
+        )
+
+        pendingFlow.value = listOf(reversal, failed)
+        advanceUntilIdle()
+
+        val items = viewModel.uiState.value.pendingItems
+        assertThat(items).hasSize(2)
+        assertThat(items[0].isEligibleForConfirmation).isFalse()
+        assertThat(items[0].ineligibleReason).isEqualTo(IneligibleReason.REVERSAL_OR_REFUND)
+        assertThat(items[1].isEligibleForConfirmation).isFalse()
+        assertThat(items[1].ineligibleReason).isEqualTo(IneligibleReason.FAILED_PAYMENT)
+    }
+
     private fun createItem(
         id: Long,
         status: TransactionStatus = TransactionStatus.SUCCESS,
@@ -231,6 +259,7 @@ class NotificationInboxViewModelTest {
         paymentMode: ParsedPaymentMode? = ParsedPaymentMode.UPI,
         settlementEvidence: String? = SettlementEvidence.EXPLICIT_SETTLED.name,
         duplicateConfidence: DuplicateMatchConfidence = DuplicateMatchConfidence.NONE,
+        ruleIdentifier: String? = null,
         explanation: String = "Parsed"
     ) = NotificationInboxItem(
         id = id,
@@ -244,6 +273,7 @@ class NotificationInboxViewModelTest {
         status = status,
         parseResultType = parseResultType,
         reviewStatus = reviewStatus,
+        ruleIdentifier = ruleIdentifier,
         settlementEvidence = settlementEvidence,
         explanation = explanation,
         duplicateConfidence = duplicateConfidence

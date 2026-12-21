@@ -424,10 +424,14 @@ class RealSqliteConfirmationIntegrationTest {
 
         override suspend fun pruneResolvedInboxItems(cutoffEpoch: Long): Int = 0
         override suspend fun deleteInboxItem(item: NotificationInboxEntity) {}
+        override suspend fun getAllInboxItemsSnapshot(): List<NotificationInboxEntity> = emptyList()
+        override suspend fun insertInboxItemAbortOnConflict(item: NotificationInboxEntity): Long = insertInboxItem(item)
+        override suspend fun deleteAllInboxItems() {}
     }
 
     private class SqliteTransactionDao(private val conn: Connection) : TransactionDao {
         override fun getAllTransactions(): Flow<List<TransactionEntity>> = flowOf(emptyList())
+        override fun getTransactionsInRange(startInclusiveMs: Long, endExclusiveMs: Long): Flow<List<TransactionEntity>> = flowOf(emptyList())
         override fun getTotalCreditPaise(): Flow<Long?> = flowOf(0L)
         override fun getTotalDebitPaise(): Flow<Long?> = flowOf(0L)
 
@@ -453,6 +457,14 @@ class RealSqliteConfirmationIntegrationTest {
             }
         }
 
+        override suspend fun updateTransaction(transaction: TransactionEntity) {}
+
         override suspend fun deleteTransaction(transaction: TransactionEntity) {}
+
+        override suspend fun getAllTransactionsSnapshot(): List<TransactionEntity> = emptyList()
+
+        override suspend fun insertTransactionAbortOnConflict(transaction: TransactionEntity): Long = insertTransaction(transaction)
+
+        override suspend fun deleteAllTransactions() {}
     }
 }

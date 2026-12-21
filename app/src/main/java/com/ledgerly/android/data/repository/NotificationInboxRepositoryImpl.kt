@@ -8,6 +8,7 @@ import com.ledgerly.android.core.database.entity.NotificationInboxEntity
 import com.ledgerly.android.core.database.entity.TransactionEntity
 import com.ledgerly.android.core.parser.dedup.DedupTokenProvider
 import com.ledgerly.android.core.parser.dedup.DuplicateDetector
+import com.ledgerly.android.core.parser.model.AmbiguityReason
 import com.ledgerly.android.core.parser.model.NotificationPayload
 import com.ledgerly.android.core.parser.model.ParsedPaymentMode
 import com.ledgerly.android.core.parser.model.ParsedTransaction
@@ -128,6 +129,16 @@ class NotificationInboxRepositoryImpl @Inject constructor(
                 val payload = result.rawPayload
                 val primaryCandidate = result.extractedCandidates.firstOrNull()
                 val dedupToken = dedupTokenProvider.computeToken(primaryCandidate?.candidateReference)
+                val (mappedStatus, mappedEvidence) = when (result.reason) {
+                    AmbiguityReason.FAILED_TRANSACTION ->
+                        TransactionStatus.FAILED.name to SettlementEvidence.FAILED_SETTLEMENT.name
+                    AmbiguityReason.PENDING_TRANSACTION ->
+                        TransactionStatus.PENDING.name to SettlementEvidence.PENDING_SETTLEMENT.name
+                    AmbiguityReason.REVERSAL_OR_REFUND ->
+                        TransactionStatus.UNKNOWN.name to SettlementEvidence.INSUFFICIENT_EVIDENCE.name
+                    else ->
+                        TransactionStatus.UNKNOWN.name to SettlementEvidence.INSUFFICIENT_EVIDENCE.name
+                }
 
                 val entity = NotificationInboxEntity(
                     postTimestamp = payload.postTimestamp,
@@ -138,11 +149,11 @@ class NotificationInboxRepositoryImpl @Inject constructor(
                     partyName = null,
                     paymentMode = null,
                     dedupToken = dedupToken,
-                    status = TransactionStatus.UNKNOWN.name,
+                    status = mappedStatus,
                     parseResultType = "AMBIGUOUS",
                     reviewStatus = ReviewStatus.PENDING_REVIEW.name,
-                    ruleIdentifier = null,
-                    settlementEvidence = SettlementEvidence.INSUFFICIENT_EVIDENCE.name,
+                    ruleIdentifier = result.reason.name,
+                    settlementEvidence = mappedEvidence,
                     explanation = "Ambiguous: ${result.reason}"
                 )
 

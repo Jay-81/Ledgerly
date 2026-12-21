@@ -47,6 +47,19 @@ android {
 
     buildFeatures {
         compose = true
+        buildConfig = true
+    }
+
+    flavorDimensions += "capture"
+    productFlavors {
+        create("standard") {
+            dimension = "capture"
+            buildConfigField("boolean", "SMS_CAPTURE_SUPPORTED", "false")
+        }
+        create("sms") {
+            dimension = "capture"
+            buildConfigField("boolean", "SMS_CAPTURE_SUPPORTED", "true")
+        }
     }
 
     packaging {
@@ -100,6 +113,7 @@ dependencies {
     testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.androidx.room.testing)
     testImplementation(libs.sqlite.jdbc)
+    testImplementation("org.json:json:20240303")
 
     debugImplementation(libs.androidx.compose.ui.tooling)
 }

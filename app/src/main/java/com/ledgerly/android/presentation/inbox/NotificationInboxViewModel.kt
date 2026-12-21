@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.ledgerly.android.R
 import com.ledgerly.android.core.notification.NotificationSourceFilter
 import com.ledgerly.android.core.parser.dedup.DuplicateMatchConfidence
+import com.ledgerly.android.core.parser.model.AmbiguityReason
 import com.ledgerly.android.core.parser.model.ParsedPaymentMode
 import com.ledgerly.android.core.parser.model.SettlementEvidence
 import com.ledgerly.android.core.parser.model.TransactionStatus
@@ -34,7 +35,8 @@ enum class IneligibleReason {
     FAILED_PAYMENT,
     AMBIGUOUS_DETAILS,
     UNRECOGNIZED_FORMAT,
-    INSUFFICIENT_SETTLEMENT_EVIDENCE
+    INSUFFICIENT_SETTLEMENT_EVIDENCE,
+    REVERSAL_OR_REFUND
 }
 
 data class InboxItemUiModel(
@@ -65,8 +67,11 @@ class NotificationInboxViewModel @Inject constructor(
     sourceFilter: NotificationSourceFilter
 ) : ViewModel() {
 
-    private val sourceLabelsByPackage: Map<String, String> = sourceFilter.getSupportedSources()
-        .associate { it.packageName.trim().lowercase() to it.providerLabel }
+    private val sourceLabelsByPackage: Map<String, String> =
+        sourceFilter.getSupportedSources()
+            .associate { it.packageName.trim().lowercase() to it.providerLabel } +
+            com.ledgerly.android.core.sms.registry.BankSenderRegistry.allEntries()
+                .associate { it.sourceId.lowercase() to it.displayName }
 
     private val _uiState = MutableStateFlow(NotificationInboxUiState())
     val uiState: StateFlow<NotificationInboxUiState> = _uiState.asStateFlow()
@@ -211,6 +216,7 @@ class NotificationInboxViewModel @Inject constructor(
             when {
                 item.status == TransactionStatus.PENDING -> IneligibleReason.PENDING_PAYMENT
                 item.status == TransactionStatus.FAILED -> IneligibleReason.FAILED_PAYMENT
+                item.ruleIdentifier == AmbiguityReason.REVERSAL_OR_REFUND.name -> IneligibleReason.REVERSAL_OR_REFUND
                 item.parseResultType == "AMBIGUOUS" -> IneligibleReason.AMBIGUOUS_DETAILS
                 item.parseResultType == "UNRECOGNIZED" -> IneligibleReason.UNRECOGNIZED_FORMAT
                 else -> IneligibleReason.INSUFFICIENT_SETTLEMENT_EVIDENCE

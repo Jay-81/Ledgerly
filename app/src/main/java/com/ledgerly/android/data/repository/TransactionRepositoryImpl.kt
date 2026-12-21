@@ -23,6 +23,14 @@ class TransactionRepositoryImpl @Inject constructor(
         }
     }
 
+    override fun getTransactionsInRange(
+        startInclusiveMs: Long,
+        endExclusiveMs: Long
+    ): Flow<List<Transaction>> {
+        return transactionDao.getTransactionsInRange(startInclusiveMs, endExclusiveMs)
+            .map { entities -> entities.map { it.toDomain() } }
+    }
+
     override fun getLedgerSummary(): Flow<LedgerSummary> {
         return combine(
             transactionDao.getTotalCreditPaise(),
@@ -40,6 +48,10 @@ class TransactionRepositoryImpl @Inject constructor(
 
     override suspend fun insertTransaction(transaction: Transaction): Long {
         return transactionDao.insertTransaction(transaction.toEntity())
+    }
+
+    override suspend fun updateTransaction(transaction: Transaction) {
+        transactionDao.updateTransaction(transaction.toEntity())
     }
 
     override suspend fun deleteTransaction(transaction: Transaction) {

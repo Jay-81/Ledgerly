@@ -1,8 +1,10 @@
 package com.ledgerly.android.di
 
+import com.ledgerly.android.data.backup.BackupRepositoryImpl
 import com.ledgerly.android.data.repository.NotificationInboxRepositoryImpl
 import com.ledgerly.android.data.repository.TransactionRepositoryImpl
 import com.ledgerly.android.data.repository.UserPreferencesRepositoryImpl
+import com.ledgerly.android.domain.repository.BackupRepository
 import com.ledgerly.android.domain.repository.NotificationInboxRepository
 import com.ledgerly.android.domain.repository.TransactionRepository
 import com.ledgerly.android.domain.repository.UserPreferencesRepository
@@ -33,4 +35,10 @@ abstract class RepositoryModule {
     abstract fun bindNotificationInboxRepository(
         impl: NotificationInboxRepositoryImpl
     ): NotificationInboxRepository
+
+    @Binds
+    @Singleton
+    abstract fun bindBackupRepository(
+        impl: BackupRepositoryImpl
+    ): BackupRepository
 }

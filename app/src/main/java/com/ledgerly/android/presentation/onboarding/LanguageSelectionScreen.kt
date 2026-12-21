@@ -31,7 +31,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import com.ledgerly.android.R
-import com.ledgerly.android.core.designsystem.PrimaryBlue
 import com.ledgerly.android.core.designsystem.components.LedgerlyButton
 import com.ledgerly.android.core.localization.AppLanguage
 
@@ -49,11 +48,12 @@ fun LanguageSelectionScreen(
                     .fillMaxWidth()
                     .padding(20.dp)
             ) {
-                LedgerlyButton(
+                    LedgerlyButton(
                     onClick = {
                         viewModel.confirmLanguage(onLanguageSelected)
                     },
-                    containerColor = PrimaryBlue
+                    containerColor = MaterialTheme.colorScheme.primary,
+                    contentColor = MaterialTheme.colorScheme.onPrimary
                 ) {
                     Text(
                         text = stringResource(R.string.continue_button),
@@ -110,17 +110,17 @@ private fun LanguageCard(
     onSelect: () -> Unit
 ) {
     Card(
-        shape = RoundedCornerShape(12.dp),
+        shape = MaterialTheme.shapes.medium,
         colors = CardDefaults.cardColors(
             containerColor = if (isSelected) {
-                MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f)
+                MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.6f)
             } else {
                 MaterialTheme.colorScheme.surface
             }
         ),
         border = BorderStroke(
             width = if (isSelected) 2.dp else 1.dp,
-            color = if (isSelected) PrimaryBlue else MaterialTheme.colorScheme.outlineVariant
+            color = if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant
         ),
         modifier = Modifier
             .fillMaxWidth()
@@ -150,7 +150,7 @@ private fun LanguageCard(
             RadioButton(
                 selected = isSelected,
                 onClick = onSelect,
-                colors = RadioButtonDefaults.colors(selectedColor = PrimaryBlue)
+                colors = RadioButtonDefaults.colors(selectedColor = MaterialTheme.colorScheme.primary)
             )
         }
     }
